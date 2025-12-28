@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie-Haven</title>    
+    <script src="validation.js"></script>
+     
+    </head>
+<body>
+           <img src="/Images/My_backgroundimage.png" class="myImage">
+           <div class = "loginBody">
+
+
+            <div class = "ParaStyle"> "Your food called, it wants to go home with you" - Foodie Haven
+            </div>
+          
+            <h1>Login</h1>
+
+            <h4>Welcome Back!</h4>
+            
+            <!-- <div class="para2style">Enter your Email id & Password to access Foodie-Haven</div><br/>
+                <label>Email Id</label>
+                <br/>
+                <input type="email" name="email" id="emailId" required size="40"/>
+                <br/>
+                <label>Password</label>
+                <br/>
+                <input type="password" name="password" id="password" required size="40"/>
+                
+                
+        </div>
+
+        <div class="formStyle">
+            <form action="dashboard.html" onsubmit="return validate()">
+                <input type="submit" value="Login"/> 
+            </form>
+            
+            <div class ="inputClassreset">
+                <input type="submit" value="Reset" onclick="resetForm()"/>
+            </div>
+        </div>  -->
+
+
+        <div class="para2Style">
+        Enter your Email id & Password to access Foodie-Haven<br/><br/>
+        </div>
+
+        <div class="formStyle">
+        <form id="loginForm" action="dashboard.html" onsubmit="return validate()">
+            <label>Email address</label><br/>
+            <input type="email" id="emailId" placeholder="Email address.." size="40"/>
+            <br/>
+            <label>Password</label><br/>
+            <input type="password" id="password" placeholder="Type password here.." size="40"/>
+            <br/><br/>
+
+            <div class="buttonRow">
+            <input type="submit" value="Login"/> 
+            <input type="button" value="Reset" onclick="resetForm()"/>
+            </div>
+</body>
+</html>
